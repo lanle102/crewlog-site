@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CrewLog: the pilot’s digital logbook</title>
+<meta name="description" content="Type OUT and IN. CrewLog works out the other hours and draws every leg on the globe. For iPhone and iPad.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="../assets/icon.png">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body class="home">
+<a class="skip" href="#main">Skip to content</a>
+<header>
+<a class="brand" href="../en/"><img src="../assets/icon.png" alt="" width="32" height="32">CrewLog</a>
+<nav><a href="../en/privacy/">Privacy</a><a href="../en/support/">Support</a><a href="../" lang="vi" class="lang">Tiếng Việt</a></nav>
+</header>
+<main id="main">
+<div class="sky" role="img" aria-label="The Earth at night with sample routes from Vietnam. Drag to turn it.">
+<img class="still" src="../assets/globe-still.webp" alt="">
+<canvas id="globe" data-earth="../assets/earth-night.webp"></canvas>
+<canvas id="lines"></canvas>
+</div>
+<div class="say">
+<h1>A flying life, <br>in one logbook.</h1>
+<p class="lead">Type OUT and IN, and CrewLog works out the other hours. Every leg you fly becomes a line on the globe.</p>
+<form id="leg" novalidate data-airports="../assets/airports.txt" data-done="{a} to {b}, {nm} NM." data-unknown="No airport found for {code}. Try another ICAO or IATA code." data-empty="Type an airport code, such as VVNB or HAN." data-same="From and To are the same airport." data-offline="The airport list did not load. Check your connection and try again.">
+<p class="ask">Try one of your own legs</p>
+<label><span>From</span><input name="from" value="VVNB" maxlength="4" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-describedby="said"></label>
+<label><span>To</span><input name="to" value="LFPG" maxlength="4" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-describedby="said"></label>
+<button>Draw the leg</button>
+<p id="said" role="status">ICAO or IATA code. What you type stays on this page.</p>
+</form>
+<p class="soon">Coming to the App Store for iPhone and iPad</p>
+</div>
+<figure class="phone"><img src="../assets/logbook-en.webp" width="780" height="1695" alt="The CrewLog logbook on iPhone, with sample flights"></figure>
+<p class="small">The flights shown are sample data. Earth at night: NASA. Airports: OurAirports.</p>
+</main>
+<footer><a href="../en/privacy/">Privacy</a><a href="../en/terms/">Terms</a><a href="../en/support/">Support</a><a href="mailto:support@airconnecting.com">support@airconnecting.com</a><span>© 2026 AirConnecting</span></footer>
+<script type="module" src="../assets/globe.js"></script>
+</body>
+</html>

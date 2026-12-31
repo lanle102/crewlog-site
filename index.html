@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CrewLog: sổ bay điện tử cho phi công</title>
+<meta name="description" content="Gõ giờ OUT và IN, CrewLog tính các cột giờ còn lại và vẽ mỗi chặng bay lên địa cầu. Dành cho iPhone và iPad.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="./assets/icon.png">
+<link rel="stylesheet" href="./assets/site.css">
+</head>
+<body class="home">
+<a class="skip" href="#main">Tới nội dung chính</a>
+<header>
+<a class="brand" href="./"><img src="./assets/icon.png" alt="" width="32" height="32">CrewLog</a>
+<nav><a href="./privacy/">Quyền riêng tư</a><a href="./support/">Hỗ trợ</a><a href="./en/" lang="en" class="lang">English</a></nav>
+</header>
+<main id="main">
+<div class="sky" role="img" aria-label="Địa cầu về đêm với các đường bay mẫu từ Việt Nam. Kéo để xoay.">
+<img class="still" src="./assets/globe-still.webp" alt="">
+<canvas id="globe" data-earth="./assets/earth-night.webp"></canvas>
+<canvas id="lines"></canvas>
+</div>
+<div class="say">
+<h1>Cả đời bay, <br>một cuốn sổ.</h1>
+<p class="lead">Gõ giờ OUT và IN, CrewLog tính các cột giờ còn lại. Mỗi chặng bạn bay thành một đường trên địa cầu.</p>
+<form id="leg" novalidate data-airports="./assets/airports.txt" data-done="{a} đến {b}, {nm} NM." data-unknown="Không tìm thấy sân bay {code}. Thử mã ICAO hoặc IATA khác." data-empty="Gõ mã sân bay, ví dụ VVNB hoặc HAN." data-same="Nơi đi và nơi đến đang giống nhau." data-offline="Chưa tải được danh sách sân bay. Kiểm tra mạng rồi bấm lại.">
+<p class="ask">Thử một chặng của bạn</p>
+<label><span>Đi</span><input name="from" value="VVNB" maxlength="4" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-describedby="said"></label>
+<label><span>Đến</span><input name="to" value="LFPG" maxlength="4" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-describedby="said"></label>
+<button>Vẽ chặng</button>
+<p id="said" role="status">Mã ICAO hoặc IATA. Chặng bạn gõ chỉ nằm trên trang này.</p>
+</form>
+<p class="soon">Sắp có trên App Store cho iPhone và iPad</p>
+</div>
+<figure class="phone"><img src="./assets/logbook-vi.webp" width="780" height="1695" alt="Màn Sổ bay của CrewLog trên iPhone, với các chuyến bay mẫu"></figure>
+<p class="small">Chuyến bay trong ảnh là dữ liệu mẫu. Ảnh Trái Đất về đêm: NASA. Sân bay: OurAirports.</p>
+</main>
+<footer><a href="./privacy/">Quyền riêng tư</a><a href="./terms/">Điều khoản</a><a href="./support/">Hỗ trợ</a><a href="mailto:support@airconnecting.com">support@airconnecting.com</a><span>© 2026 AirConnecting</span></footer>
+<script type="module" src="./assets/globe.js"></script>
+</body>
+</html>
